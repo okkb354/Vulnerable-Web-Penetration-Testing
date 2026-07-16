@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<Foundry>
+<VM>
+<VMId type="string">52 7b 6c a8 a0 7a 6e 4b-6e 77 41 bd 78 c5 0f 92</VMId>
+<ClientMetaData>
+<clientMetaDataAttributes/>
+<HistoryEventList/></ClientMetaData>
+<vmxPathName type="string">LB2026.vmx</vmxPathName></VM></Foundry>
